@@ -29,7 +29,7 @@ public class Program
 		{
 			input = rock;
 		}
-		else
+		else if (randomValue == 2)
 		{
 			input = scissors;
 		}
